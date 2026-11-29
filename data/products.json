@@ -1,0 +1,92 @@
+[
+  {
+    "id": "kopi-tubruk-signature",
+    "name": "Kopi Tubruk Signature",
+    "category": "Kopi",
+    "price": 18000,
+    "stock": 25,
+    "featured": false,
+    "description": "Kopi hitam pekat dengan aroma khas."
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren",
+    "category": "Kopi",
+    "price": 24000,
+    "stock": 4,
+    "featured": false,
+    "description": "Cold brew ringan dengan manis gula aren."
+  },
+  {
+    "id": "americano-peach",
+    "name": "Americano Peach",
+    "category": "Kopi",
+    "price": 19000,
+    "stock": 12,
+    "featured": false,
+    "description": "Espresso dengan rasa peach yang segar."
+  },
+  {
+    "id": "americano-blackcurrant",
+    "name": "Americano Blackcurrant",
+    "category": "Kopi",
+    "price": 29000,
+    "stock": 0,
+    "featured": false,
+    "description": "Americano blackcurrant, manis dan sedikit asam."
+  },
+  {
+    "id": "v60",
+    "name": "V60",
+    "category": "Kopi",
+    "price": 16000,
+    "stock": 20,
+    "featured": false,
+    "description": "Manual brew dengan rasa bersih."
+  },
+  {
+    "id": "es-kopi-kenangan-galau",
+    "name": "Es Kopi Kenangan Galau",
+    "category": "Kopi",
+    "price": 22000,
+    "stock": 15,
+    "featured": true,
+    "description": "Espresso, susu creamy, dan gula aren."
+  },
+  {
+    "id": "latte-kenangan-manis",
+    "name": "Latte Kenangan Manis",
+    "category": "Kopi",
+    "price": 23000,
+    "stock": 3,
+    "featured": false,
+    "description": "Espresso dan susu creamy dengan karamel manis."
+  },
+  {
+    "id": "paket-galauin",
+    "name": "Paket Galauin",
+    "category": "Bundling",
+    "price": 45000,
+    "stock": 10,
+    "featured": false,
+    "description": "Paket kopi untuk menemani malam yang galau."
+  },
+  {
+    "id": "paket-ngangenin",
+    "name": "Paket Ngangenin",
+    "category": "Bundling",
+    "price": 50000,
+    "stock": 4,
+    "featured": false,
+    "description": "Paket kopi untuk mengenang momen yang bikin kangen."
+  },
+  {
+    "id": "paket-nemenin",
+    "name": "Paket Nemenin",
+    "category": "Bundling",
+    "price": 60000,
+    "stock": 0,
+    "featured": false,
+    "description": "Paket kopi untuk menemani waktu santai bersama."
+  }
+]

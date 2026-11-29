@@ -984,3 +984,35 @@ fieldset:has(input[aria-invalid="true"]) {
   flex-direction: column;
   gap: var(--space-2);
 }
+/* ===== P13: katalog hasil Fetch ===== */
+
+.catalog-status {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background: #f3f4f6;
+}
+.catalog-status.loading { background: #fef3c7; }
+.catalog-status.success { background: #dcfce7; }
+.catalog-status.empty   { background: #e0f2fe; }
+.catalog-status.error   { background: #fee2e2; }
+
+.js-product-grid .product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 0;
+  height: auto;
+  padding: 1rem;
+}
+
+.js-product-grid .product-card > * {
+  margin: 0;
+}
+
+.js-product-grid .product-card .stock-badge {
+  align-self: flex-start;
+}
+
+.js-product-grid .product-card .ghost-button {
+  margin-top: auto;
+}
