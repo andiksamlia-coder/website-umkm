@@ -15,7 +15,8 @@
     "price": 24000,
     "stock": 4,
     "featured": false,
-    "description": "Cold brew ringan dengan manis gula aren."
+    "description": "Cold brew ringan dengan manis gula aren.",
+    "discountPrice": 20000
   },
   {
     "id": "americano-peach",
@@ -78,7 +79,8 @@
     "price": 50000,
     "stock": 4,
     "featured": false,
-    "description": "Paket kopi untuk mengenang momen yang bikin kangen."
+    "description": "Paket kopi untuk mengenang momen yang bikin kangen.",
+    "discountPrice": 45000
   },
   {
     "id": "paket-nemenin",

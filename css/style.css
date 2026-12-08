@@ -984,7 +984,7 @@ fieldset:has(input[aria-invalid="true"]) {
   flex-direction: column;
   gap: var(--space-2);
 }
-/* ===== P13: katalog hasil Fetch ===== */
+
 
 .catalog-status {
   padding: 0.5rem 0.75rem;
@@ -1015,4 +1015,120 @@ fieldset:has(input[aria-invalid="true"]) {
 
 .js-product-grid .product-card .ghost-button {
   margin-top: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+}
+
+
+caption {
+  caption-side: top;
+}
+
+
+.btn-primary {
+  --bs-btn-color: var(--color-on-primary);
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-color: var(--color-on-primary);
+  --bs-btn-hover-bg: var(--color-primary-strong);
+  --bs-btn-hover-border-color: var(--color-primary-strong);
+  --bs-btn-active-color: var(--color-on-primary);
+  --bs-btn-active-bg: var(--color-primary-strong);
+  --bs-btn-active-border-color: var(--color-primary-strong);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--color-primary-strong);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-color: var(--color-on-primary);
+  --bs-btn-hover-bg: var(--color-primary);
+  --bs-btn-hover-border-color: var(--color-primary);
+  --bs-btn-active-color: var(--color-on-primary);
+  --bs-btn-active-bg: var(--color-primary-strong);
+  --bs-btn-active-border-color: var(--color-primary-strong);
+}
+
+
+.card.product-card {
+  --bs-card-border-radius: var(--radius-md);
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.card.product-card .card-img-top {
+  border-radius: 0;
+}
+
+.card.product-card.favorite {
+  background: var(--color-accent-soft);
+  border: 2px solid var(--color-primary);
+}
+
+.card.product-card .price {
+  margin: 0;
+  color: var(--color-text-accent);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+
+.row.js-product-grid {
+  display: flex;
+  grid-template-columns: none;
+  gap: 0;
+}
+
+
+.about-hero .container > .hero-row {
+  margin: 0;
+}
+
+
+.accordion {
+  --bs-accordion-btn-color: var(--color-text);
+  --bs-accordion-active-color: var(--color-primary-strong);
+  --bs-accordion-active-bg: var(--color-accent-soft);
+  --bs-accordion-border-color: var(--color-border);
+}
+
+.accordion-button:hover {
+  color: var(--bs-accordion-btn-color);
+  background-color: var(--color-accent-soft);
+}
+
+.accordion-button:not(.collapsed),
+.accordion-button:not(.collapsed):hover {
+  color: var(--bs-accordion-active-color);
+  background-color: var(--bs-accordion-active-bg);
+}
+
+
+.btn:focus-visible,
+.accordion-button:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+
+legend {
+  float: none;
+  width: auto;
+  padding: 0;
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+
+.card.product-card .price del {
+  font-weight: 400;
 }
